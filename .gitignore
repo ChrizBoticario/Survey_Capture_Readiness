@@ -1,0 +1,10 @@
+/Portfolio/
+/Tests/
+/Samples/
+/Results/
+/Releases/
+/Codes/build/
+/Codes/dist/
+__pycache__/
+*.py[cod]
+.venv/
